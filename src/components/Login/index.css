@@ -1,0 +1,84 @@
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #000000;
+    padding: 16px; /* avoid touching screen edges on small devices */
+}
+.login-form {
+    background-color: #272727;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    max-width: 430px;
+    gap: 16px; /* consistent vertical spacing between children */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+.website-logo-login-form {
+    width: 120px;
+    display: block; /* allow auto margins to center */
+    margin: 0 auto 20px; /* centered logo with bottom spacing */
+}
+.input-field-container {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 12px; /* spacing between input groups */
+}
+.input-field-container:last-of-type {
+    margin-bottom: 0;
+}
+.login-input-label {
+    font-family: 'Roboto';
+    font-size: 14px;
+    font-weight: 600;
+    margin-left: 2px;
+    color: #f8fafc;
+}
+.login-input-field {
+    flex-grow: 1;
+    margin-top: 6px;
+    font-family: 'Roboto';
+    height: 40px;
+    padding: 5px 5px 5px 15px;
+    background-color: transparent;
+    border: 1px solid #64748b;
+    border-radius: 3px;
+    font-size: 14px;
+    color: #f8fafc;
+    outline: none;
+    cursor: pointer;
+}
+.login-button {
+    width: 100%;
+    background-color: #6366f1;
+    color: #f8fafc;
+    font-family: 'Roboto';
+    font-size: 14px;
+    font-weight: 600;
+    height: 40px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    outline: none;
+    margin-top: 4px; /* slight separation from previous field */
+}
+.error-msg {
+    margin-top: 2px;
+    margin-left: 4px;
+    color: #ff0b37;
+    font-family: 'Roboto';
+    font-size: 12px;
+}
+@media (min-width: 768px) {
+    .login-form {
+        padding: 40px;
+        gap: 20px;
+    }
+    .website-logo-login-form {
+        width: 150px;
+        margin-bottom: 30px;
+    }
+}

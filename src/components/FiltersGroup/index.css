@@ -1,0 +1,45 @@
+.filters-group-container {
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 18px; /* space between sections */
+}
+
+.filter-heading {
+    margin: 8px 0 10px;
+    font-family: 'Roboto';
+    color: #f8fafc;
+    font-size: 18px;
+    font-weight: 500;
+}
+.filters-list {
+    padding-left: 0px;
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    margin: 0px;
+    row-gap: 10px; /* space between items */
+}
+.filters-list-item {
+    display: flex;
+    align-items: center;
+}
+.checkbox-input {
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+    outline: none;
+}
+.filter-label {
+    font-family: 'Roboto';
+    color: #f1f5f9;
+    margin-left: 15px;
+    font-size: 15px;
+    font-weight: 400;
+}
+
+.separator {
+    border: 0;
+    border-top: 1px solid #7e858e;
+    margin: 14px 0 6px; /* spacing between Employment and Salary sections */
+}
